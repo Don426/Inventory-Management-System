@@ -1,0 +1,11 @@
+[ProductManagement]
+This form is used to Manage all products. Use the buttons below the grid (Previous, Next, First, Last) to navigate through the products. Alternatively navigate to the Search and Filter tab where you will find various inputs to find and filter the products displayed. If you want to edit a products detail, select the product from the grid and edit the products details in the updated fields. Furthermore, you can Create a new product or Delete a product by selecting the appropriate buttons on the right and following the prompts.
+ 
+[SalesManagement]
+This form is used to record sales, specifically orders as they occur during a sale. Select “Create New Order” to start a new sale, input the customers details in the Customer Name, Last Name and Email fields. To select the products for the sale, select either the ProductID or the Product Name in the Combo boxes under “Order Details” and input the quantity in the Quantity field. The price of the item will be displayed under the details for reference.  Click add item to add the product and quantity to the invoice. You can view the running total of the transaction at the bottom right. Once you are ready to proceed to the transaction, click on the Finish button OR select the Cancel button to stop the order.
+
+[SalesOverview]
+This form is used to view all the sales and transactions that occurred and provide useful transaction summaries. Use the Navigation buttons below the grid to navigate through the transactions. Furthermore, navigate to the Filter and Search Tab at the bottom to access various searching options. Select your criteria and click the button below the input field to perform the search. View Sales Analytics on the Analytics tab.
+
+[Suppliers]
+This form is used to view and manage all the company’s suppliers. Use the 4 navigation buttons (Previous, Next First, Last) to navigate through the Suppliers. You can edit Supplier details by selecting the supplier and editing their details in the updated input fields in the bottom section of the form. You can create a new supplier by selecting the New Supplier button and following the prompts. Lastly you can delete a supplier by clicking on the Delete Supplier button and following the prompts.
